@@ -1,0 +1,75 @@
+<div class="container">
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Visualisation des gaz</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<h1><i class="fa-solid fa-leaf"></i> Émissions de gaz</h1>
+
+<h2><i class="fa-solid fa-flask"></i>Choix des paramètres</h2>
+<label></i> Espèce :</label>
+<select id="espece">
+  <option value="CO2">CO2</option>
+  <option value="CH4">CH4</option>
+  <option value="CO">CO</option>
+  <option value="Formaldéhyde">Formaldéhyde</option>
+  <option value="Méthanol">Méthanol</option>
+  <option value="Propène">Propène</option>
+  <option value="Acétaldéhyde">Acétaldéhyde</option>
+  <option value="Butène">Butène</option>
+  <option value="Acétone">Acétone</option>
+  <option value="Acide Acétique">Acide Acétique</option>
+  <option value="Isoprène">Isoprène</option>
+  <option value="Benzène">Benzène</option>
+  <option value="Acide Butanoique">Acide Butanoique</option>
+  <option value="Toluène">Toluène</option>
+  <option value="Xylène">Xylène</option>
+  <option value="Monoterpène">Monoterpène</option>  
+</select>
+
+<label></i> Hauteur :</label>
+<select id="hauteur">
+  <option value="0.1">0.1m</option>
+  <option value="2">2m</option>
+  <option value="7">7m</option>
+  <option value="10">10m</option>
+  <option value="17">17m</option>
+</select>
+
+<button onclick="loadData()">Afficher</button>
+
+<h2><i class="fa-solid fa-book-open"></i> Comprendre les gaz et COV</h2>
+
+<div class="table-container">
+    <table id="table-explication">
+      <thead>
+        <tr>
+          <th>Espèce</th>
+          <th>Caractéristiques</th>
+          <th>Impact environnemental</th>
+          <th>Variation de concentration</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+<div>
+
+
+<h2><i class="fa-solid fa-chart-line"></i> Visualisation des données</h2>
+<canvas id="chart"></canvas>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
+
+<div>

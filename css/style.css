@@ -1,0 +1,129 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8f5e9; /* vert très clair */
+  margin: 0;
+  padding: 20px;
+  color: #2c3e50;
+}
+
+canvas {
+  margin-top: 30px;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+i {
+  margin-right: 8px;
+  color: #2e7d32;
+}
+
+
+#table-explication {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  font-size: 14px;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* En-tête */
+#table-explication thead {
+  background-color: #2e7d32;
+  color: white;
+}
+
+#table-explication th {
+  padding: 12px;
+  text-align: left;
+}
+
+/* Cellules */
+#table-explication td {
+  padding: 12px;
+  vertical-align: top;
+  line-height: 1.4;
+}
+
+/* Alternance de lignes */
+#table-explication tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Effet hover */
+#table-explication tbody tr:hover {
+  background-color: #e8f5e9;
+}
+
+/* Colonne espèce mise en valeur */
+#table-explication td:first-child {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* Responsive (important) */
+@media (max-width: 768px) {
+  #table-explication {
+    font-size: 12px;
+  }
+}
+
+.titre-section {
+  margin-top: 40px;
+  color: #2c3e50;
+  border-left: 5px solid #66bb6a;
+  padding-left: 10px;
+}
+
+.table-container {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1500px;
+  width: 90%;
+  margin: auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #2e7d32;
+  border-left: 6px solid #66bb6a;
+  padding-left: 10px;
+  margin-top: 40px;
+}
+
+select {
+  padding: 8px;
+  margin: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #66bb6a;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #2e7d32;
+}
+
